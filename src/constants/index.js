@@ -1,281 +1,277 @@
+// src/constants/index.js
+
+// =======================
+// Projects (you can expand these later)
+// =======================
 export const myProjects = [
   {
     id: 1,
-    title: "E-commerce Platform",
+    title: "3D Portfolio Website",
     description:
-      "Facilitates purchases from international websites like Amazon and eBay, allowing customers to shop from these sites and have products delivered domestically.",
+      "My personal portfolio focused on coding work, built with React and modern UI motion.",
     subDescription: [
-      "Built a scalable application with ASP.NET Core MVC, integrating global platforms like Amazon for domestic delivery.",
-      "Implemented secure authentication and database management using ASP.NET Core Identity and Entity Framework Core.",
-      "Designed a responsive frontend with Tailwind CSS, enhancing user experience.",
-      "Added payment systems, localization, and product filtering for functionality improvements.",
+      "Responsive layout with smooth section navigation (Projects, Physics, Education, Research, Work, Contact).",
+      "Interactive motion effects and hover previews for project cards.",
+      "Clean constants-driven data so sections map automatically.",
+      "Deployed as a fast, static site.",
     ],
-    href: "",
+    href: "", // add your live URL
     logo: "",
-    image: "/assets/projects/accessories.jpg",
+    image: "/assets/projects/portfolio.jpg", // optional: replace with an existing image in your repo
     tags: [
-      {
-        id: 1,
-        name: "C#",
-        path: "/assets/logos/csharp.svg",
-      },
-      {
-        id: 2,
-        name: ".Net",
-        path: "/assets/logos/dotnet.svg",
-      },
-      {
-        id: 3,
-        name: "Ef Core",
-        path: "/assets/logos/efcore.png",
-      },
-      {
-        id: 4,
-        name: "TailwindCSS",
-        path: "/assets/logos/tailwindcss.svg",
-      },
+      { id: 1, name: "React", path: "/assets/logos/react.svg" },
+      { id: 2, name: "TailwindCSS", path: "/assets/logos/tailwindcss.svg" },
+      { id: 3, name: "Vite.js", path: "/assets/logos/vitejs.svg" },
+      { id: 4, name: "JavaScript", path: "/assets/logos/javascript.svg" },
     ],
   },
   {
     id: 2,
-    title: "Authentication & Authorization System",
+    title: "Auth & RBAC System",
     description:
-      "A secure authentication and authorization system using Auth0 for seamless user management.",
+      "Authentication + role-based authorization for web apps, using a clean React front end.",
     subDescription: [
-      "Integrated Auth0 for authentication, supporting OAuth, JWT, and multi-factor authentication.",
-      "Implemented role-based access control (RBAC) for fine-grained user permissions.",
-      "Developed a React-based frontend with Tailwind CSS for a sleek user experience.",
-      "Connected to a secure SQLite database for user data storage.",
+      "OAuth/JWT with a hosted provider and client libraries.",
+      "Role-based access control with protected routes.",
+      "Accessible UI components and form validation.",
+      "Configurable provider keys and env setup.",
     ],
-    href: "",
+    href: "", // repo or demo
     logo: "",
     image: "/assets/projects/auth-system.jpg",
     tags: [
-      {
-        id: 1,
-        name: "Auth0",
-        path: "/assets/logos/auth0.svg",
-      },
-      {
-        id: 2,
-        name: "React",
-        path: "/assets/logos/react.svg",
-      },
-      {
-        id: 3,
-        name: "SQLite",
-        path: "/assets/logos/sqlite.svg",
-      },
-      {
-        id: 4,
-        name: "TailwindCSS",
-        path: "/assets/logos/tailwindcss.svg",
-      },
+      { id: 1, name: "Auth0", path: "/assets/logos/auth0.svg" },
+      { id: 2, name: "React", path: "/assets/logos/react.svg" },
+      { id: 3, name: "SQLite", path: "/assets/logos/sqlite.svg" },
+      { id: 4, name: "TailwindCSS", path: "/assets/logos/tailwindcss.svg" },
     ],
   },
   {
     id: 3,
-    title: "Blazor Web App",
+    title: "N-Body Orbital Simulator",
     description:
-      "A modern, interactive web application built with Blazor WebAssembly and .NET Core.",
+      "Interactive two-/multi-body gravity playground: set masses, positions, and watch orbits evolve.",
     subDescription: [
-      "Developed a fully interactive Single Page Application (SPA) using Blazor WebAssembly.",
-      "Implemented API interactions using .NET Core for a robust backend.",
-      "Designed responsive UI components with Tailwind CSS for an enhanced UX.",
-      "Integrated SQLite for efficient client-side database storage.",
+      "Stable numerical integrator; energy trend indicator.",
+      "Canvas rendering with simple performance optimizations.",
+      "Prebuilt presets and reset controls.",
     ],
-    href: "",
+    href: "", // demo or repo
     logo: "",
-    image: "/assets/projects/blazor-app.jpg",
+    image: "/assets/projects/nbody.jpg",
     tags: [
-      {
-        id: 1,
-        name: "Blazor",
-        path: "/assets/logos/blazor.svg",
-      },
-      {
-        id: 2,
-        name: ".NET Core",
-        path: "/assets/logos/dotnetcore.svg",
-      },
-      {
-        id: 3,
-        name: "SQLite",
-        path: "/assets/logos/sqlite.svg",
-      },
-      {
-        id: 4,
-        name: "TailwindCSS",
-        path: "/assets/logos/tailwindcss.svg",
-      },
+      { id: 1, name: "JavaScript", path: "/assets/logos/javascript.svg" },
+      { id: 2, name: "HTML5", path: "/assets/logos/html5.svg" },
+      { id: 3, name: "CSS3", path: "/assets/logos/css3.svg" },
+      { id: 4, name: "Vite.js", path: "/assets/logos/vitejs.svg" },
     ],
   },
   {
     id: 4,
-    title: "C++ Game Engine",
+    title: "Electric Field Line Visualizer",
     description:
-      "A lightweight C++ game engine designed for 2D and 3D game development.",
+      "Field lines and equipotential contours for point charges; draggable sources and live vectors.",
     subDescription: [
-      "Built a powerful rendering engine using OpenGL and C++.",
-      "Developed a physics engine with collision detection and particle effects.",
-      "Implemented a scripting system for easy game customization.",
-      "Optimized performance with multi-threading and efficient memory management.",
+      "Intuitive UI to add/remove charges and visualize fields.",
+      "Fast rendering loop and simple sampling strategies.",
+      "Clear separation of math core vs. rendering layer.",
     ],
-    href: "",
+    href: "", // demo or repo
     logo: "",
-    image: "/assets/projects/game-engine.jpg",
+    image: "/assets/projects/efield.jpg",
     tags: [
-      {
-        id: 1,
-        name: "C++",
-        path: "/assets/logos/cplusplus.svg",
-      },
-      {
-        id: 2,
-        name: "C#",
-        path: "/assets/logos/csharp.svg",
-      },
-      {
-        id: 3,
-        name: "Git",
-        path: "/assets/logos/git.svg",
-      },
-      {
-        id: 4,
-        name: "Microsoft",
-        path: "/assets/logos/microsoft.svg",
-      },
-    ],
-  },
-  {
-    id: 5,
-    title: "WordPress Custom Theme",
-    description:
-      "A fully customizable WordPress theme optimized for performance and SEO.",
-    subDescription: [
-      "Developed a responsive WordPress theme using HTML5, CSS3, and JavaScript.",
-      "Integrated Tailwind CSS for modern styling and UI enhancements.",
-      "Optimized SEO and page speed using Vite.js for fast builds.",
-      "Implemented custom widgets and plugin compatibility for extended functionality.",
-    ],
-    href: "",
-    logo: "",
-    image: "/assets/projects/wordpress-theme.jpg",
-    tags: [
-      {
-        id: 1,
-        name: "WordPress",
-        path: "/assets/logos/wordpress.svg",
-      },
-      {
-        id: 2,
-        name: "HTML5",
-        path: "/assets/logos/html5.svg",
-      },
-      {
-        id: 3,
-        name: "CSS3",
-        path: "/assets/logos/css3.svg",
-      },
-      {
-        id: 4,
-        name: "Vite.js",
-        path: "/assets/logos/vitejs.svg",
-      },
-    ],
-  },
-  {
-    id: 6,
-    title: "Online Learning Platform",
-    description:
-      "A web application that allows users to enroll in courses, watch video lectures, and take quizzes.",
-    subDescription: [
-      "Built using Blazor WebAssembly for a seamless SPA experience.",
-      "Implemented video streaming with Azure Media Services.",
-      "Added a quiz system with dynamic question generation and real-time grading.",
-      "Integrated Stripe API for secure payment processing.",
-    ],
-    href: "",
-    logo: "",
-    image: "/assets/projects/elearning.jpg",
-    tags: [
-      {
-        id: 1,
-        name: "Blazor",
-        path: "/assets/logos/blazor.svg",
-      },
-      {
-        id: 2,
-        name: "Azure",
-        path: "/assets/logos/azure.svg",
-      },
-      {
-        id: 3,
-        name: "Stripe",
-        path: "/assets/logos/stripe.svg",
-      },
-      {
-        id: 4,
-        name: "TailwindCSS",
-        path: "/assets/logos/tailwindcss.svg",
-      },
+      { id: 1, name: "React", path: "/assets/logos/react.svg" },
+      { id: 2, name: "JavaScript", path: "/assets/logos/javascript.svg" },
+      { id: 3, name: "TailwindCSS", path: "/assets/logos/tailwindcss.svg" },
     ],
   },
 ];
 
+// =======================
+// Socials (used in Footer, About, etc.)
+// =======================
 export const mySocials = [
-  {
-    name: "WhatsApp",
-    href: "",
-    icon: "/assets/socials/whatsApp.svg",
-  },
-  {
-    name: "Linkedin",
-    href: "https://www.linkedin.com/in/ali-sanati/",
-    icon: "/assets/socials/linkedIn.svg",
-  },
-  {
-    name: "Instagram",
-    href: "https://www.instagram.com/ali.sanatidev/reels/",
-    icon: "/assets/socials/instagram.svg",
-  },
+  { name: "Email", href: "mailto:minhtri@uw.edu", icon: "/assets/socials/email.svg" },
+  { name: "LinkedIn", href: "www.linkedin.com/in/minh-i-nguyen", icon: "/assets/socials/linkedIn.svg" },
+  { name: "GitHub", href: "https://github.com/noletuban1", icon: "/assets/socials/github.svg" },
 ];
 
+// =======================
+// Work / Experiences (drives the Timeline)
+// =======================
 export const experiences = [
   {
-    title: "Software Developer",
-    job: "Security & Defense Projects",
-    date: "2021-2023",
+    title: "Washington State Opportunity Scholarship",
+    job: "Scholar Lead",
+    date: "Sep 2025 – Jun 2026",
     contents: [
-      "Enhanced application security and developed new features, adhering to standards set by the Passive Defense Organization and National Cyberspace Center.",
-      "Designed and implemented intuitive map interfaces using MapsUI, enhancing user experience and enabling seamless interactive map integration.",
-      "Developed applications for industrial automation, leveraging C++ and the Fatek API for PLC communication.",
-      "Enhanced responsiveness and usability of applications using Windows Forms and WPF frameworks.",
-      "Executed XML to SVG conversions using X-DOM, ensuring dynamic and efficient data visualization.",
+      "Mentor WSOS scholars; run small-group sessions; support first-gen peers across Washington.",
+      "Lead onboarding and monthly check-ins; share internship, study, and time-management resources.",
+      "Coordinate programming for 10–15 scholars and escalate issues when needed.",
     ],
   },
   {
-    title: "Back-End Developer",
-    job: "Car Manufacture",
-    date: "2023-2024",
+    title: "Instructional Center, University of Washington",
+    job: "CSE Tutor — Systems & Data Structures",
+    date: "Jan 2024 – Present",
     contents: [
-      "Engineered systems for large-scale data ingestion and analysis, ensuring efficient data processing and storage.",
-      "Developed back-end systems enabling vehicle-to-cloud communication for telemetry, diagnostics, and remote control:",
-      "✅ Implemented secure APIs, following ISO 26262 automotive safety standards.",
-      "✅ Ensured data privacy for customers and partners through industry-compliant protocols.",
-      "✅ Delivered remote features like over-the-air updates, real-time tracking, and remote start capabilities.",
+      "Tutor C/C++/Python: memory management, data structures, algorithm design, and debugging.",
+      "Coach students on pointer arithmetic, dynamic allocation, complexity, and testing discipline.",
+      "Host review sessions; create guided practice to raise performance and confidence.",
     ],
   },
   {
-    title: "Freelance Developer",
-    job: "Self-Employed",
-    date: "2025-Present",
+    title: "Math Resource Center, Highline College",
+    job: "Math Tutor",
+    date: "Jan 2023 – Jun 2023",
     contents: [
-      "Created a personal portfolio using Three.js, React, Vite, and WebAPI to showcase technical expertise.",
-      "Continuously enhancing technical skills and expanding expertise in modern web development and back-end technologies.",
+      "Tutored Algebra → Multivariable Calculus and Linear Algebra in 1:1 and small groups.",
+      "Led midterm/final reviews and built problem sets that target common pain points.",
+      "Helped train new tutors and streamlined the tutoring intake process.",
+    ],
+  },
+  {
+    title: "Foster Senior High / FRC Rapid React",
+    job: "President & Programmer, Robotics Club",
+    date: "Nov 2021 – Apr 2022",
+    contents: [
+      "Programmed Arduino (C/C++) for autonomous and driver-operated modes; refined motor control.",
+      "Collaborated on drivetrain and sensor integration; debugged wiring and controls.",
+      "Coordinated team efforts; earned regional medals through consistent iteration.",
     ],
   },
 ];
+
+// =======================
+// Education (maps cleanly in #education)
+// =======================
+export const education = [
+  {
+    school: "University of Washington — Seattle",
+    program: "B.S. Computer Science (Paul G. Allen School, Direct Admit)",
+    date: "Expected Jun 2027",
+    details: [
+      "Focus: systems, data structures, networks, full-stack development",
+      "Clubs & service: VISA, Asian in Computing (founder), WSOS Scholar Lead",
+    ],
+  },
+  {
+    school: "University of Washington — Seattle",
+    program: "B.S. Physics",
+    date: "Expected Jun 2027",
+    details: [
+      "Interests: computational physics, numerical methods, visualization",
+      "Coursework: classical mechanics, E&M, quantum, computational tools",
+    ],
+  },
+  {
+    school: "Highline College",
+    program: "A.S. — Computer Science Pathway",
+    date: "2021 – 2023",
+    details: [
+      "Math & CS foundation; tutoring in Calculus and Linear Algebra",
+      "Leadership: Robotics Club (President & Programmer)",
+    ],
+  },
+];
+
+// =======================
+// Physics (demos & tools for #physics)
+// =======================
+export const physics = [
+  {
+    title: "N-Body Orbital Simulator",
+    kind: "simulation",
+    summary:
+      "Interactive gravity simulator with adjustable masses and initial conditions; stable integrator and energy plot.",
+    tech: ["JavaScript", "Canvas/WebGL", "Numerical integration"],
+    links: { demo: "#", repo: "#" }, // add real links when ready
+  },
+  {
+    title: "Electric Field Line Visualizer",
+    kind: "visualization",
+    summary:
+      "Field lines and equipotential contours for point charges; draggable sources and live field vectors.",
+    tech: ["React", "WebGL", "GPU shaders"],
+    links: { demo: "#", repo: "#" },
+  },
+  {
+    title: "Monte Carlo Methods in Physics",
+    kind: "notebook",
+    summary:
+      "π estimation, random walks, and basic scattering toys; small toolkit for quick experiments.",
+    tech: ["Python", "NumPy", "Matplotlib"],
+    links: { demo: "#", repo: "#" },
+  },
+];
+
+// =======================
+// Research (Math + Physics + SEAL) for #research
+// =======================
+export const research = [
+  {
+    org: "UW SEAL — Sensors, Energy, and Automation Laboratory",
+    role: "Applicant Challenge / Prospective Researcher",
+    date: "2025 – Present",
+    focus: ["energy efficiency", "IoT sensing", "dashboards", "data pipelines"],
+    outcomes: [
+      "Setting up project dashboard and workflow; selecting group/quest pages for assignment.",
+      "Exploring data collection + visualization for building energy instrumentation.",
+    ],
+    links: [
+      { label: "Dashboard / Notes", href: "#" }, // add public link when available
+    ],
+  },
+  {
+    org: "Sixteenth Western Washington Community College Student Mathematics Conference",
+    role: "Presenter — Kepler’s 2nd & 3rd Laws",
+    date: "Feb 25, 2023",
+    focus: ["Kepler’s laws", "orbital mechanics", "calculus & geometry"],
+    outcomes: [
+      "Presented intuitive and formal arguments for the area law and the period–semi-major axis relation.",
+      "Built slides and diagrams to communicate the geometry behind the laws.",
+    ],
+    links: [
+      {
+        label: "Slides",
+        href:
+          "https://docs.google.com/presentation/d/1d5bDLV3MQCk1H_GejnRztn1AwA0Bf1oB/edit?usp=sharing&ouid=114442487161670092204&rtpof=true&sd=true",
+      },
+    ],
+  },
+  {
+    org: "Highline College — Math 152 (Calculus II)",
+    role: "Honors Project — Euclid of Alexandria",
+    date: "Dec 13, 2022",
+    focus: ["history of mathematics", "axiomatic method", "geometry"],
+    outcomes: [
+      "Researched Euclid’s life, the Elements, and influence on geometry & number theory.",
+      "Wrote a synthesis paper on axioms, golden ratio, and the development of geometry.",
+    ],
+    links: [
+      {
+        label: "Paper",
+        href:
+          "https://docs.google.com/document/d/1AXUxkec3nXpantGEhGWGsvMG3RO5lgXyvVin9GwDgAA/edit?usp=sharing",
+      },
+    ],
+  },
+  {
+    org: "UW Instructional Center",
+    role: "CSE/Physics Teaching Support",
+    date: "2024 – Present",
+    focus: ["systems programming", "data structures", "math for CS"],
+    outcomes: [
+      "Designed guided practice sets and review materials.",
+      "Documented common misconceptions and fixes.",
+    ],
+    links: [{ label: "Sample materials", href: "#" }],
+  },
+];
+
+// =======================
+// Reviews (used by Testimonial.jsx)
+// =======================
 export const reviews = [
   {
     name: "Jack",
@@ -300,29 +296,5 @@ export const reviews = [
     username: "@alice",
     body: "This is hands down the best thing I've experienced. Highly recommend!",
     img: "https://robohash.org/alice",
-  },
-  {
-    name: "Bob",
-    username: "@bob",
-    body: "Incredible work! The attention to detail is phenomenal.",
-    img: "https://robohash.org/bob",
-  },
-  {
-    name: "Charlie",
-    username: "@charlie",
-    body: "This exceeded all my expectations. Absolutely stunning!",
-    img: "https://robohash.org/charlie",
-  },
-  {
-    name: "Dave",
-    username: "@dave",
-    body: "Simply breathtaking. The best decision I've made in a while.",
-    img: "https://robohash.org/dave",
-  },
-  {
-    name: "Eve",
-    username: "@eve",
-    body: "So glad I found this. It has changed the game for me.",
-    img: "https://robohash.org/eve",
   },
 ];
