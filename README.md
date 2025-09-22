@@ -69,7 +69,8 @@ A modern, animated portfolio showcasing my **coding projects**, **physics demos*
 Clone & install
 
 git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/noletuban1/minh_portfolio_website.git
+cd minh_portfolio_website
 npm install
 
 
